@@ -5,3 +5,4 @@
 4. phpFileManager
 5. WordPress
 6. Cockpit
+7. Elgg
